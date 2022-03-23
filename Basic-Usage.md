@@ -11,5 +11,13 @@
 2. Give the system read/write permissions to the gamepad: `sudo chmod a+rw /dev/input/jsX`, where X is the number of your controller.
 3. Define the gamepad's device as the rosparam in `upmoon/upmoon_teleop/launch/teleop_joy.launch`. Modify the following line that appears next to your device number: `<rosparam param="joy_node/dev">/dev/input/jsX</rosparam>`.
 
+4. Verify that you can resolve the robot by it's hostname: `ping upmoon-rpi`. If this fails, manually set the IP of the hostname in /etc/hosts. See http://wiki.ros.org/ROS/NetworkSetup for details. Example:
+```
+127.0.0.1       localhost
+127.0.1.1       me10
+10.42.0.235     upmoon-rpi  # <<< Newly added line of the robot's IP
+```
+
+
 4. Run `roslaunch upmoon_teleop teleop_joy.launch` on the remote computer.
 5. Read the comments in `upmoon/upmoon_teleop/scripts/teleop_joy.py` to understand control bindings.
