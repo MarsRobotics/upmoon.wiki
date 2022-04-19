@@ -19,5 +19,19 @@
 ```
 
 
-4. Run `roslaunch upmoon_teleop teleop_joy.launch` on the remote computer.
+4. Make sure the controller is connected and turned on, and run `roslaunch upmoon_teleop teleop_joy.launch` on the remote computer.
 5. Read the comments in `upmoon/upmoon_teleop/scripts/teleop_joy.py` to understand control bindings.
+
+# Joystick Controls
+|Input			|Action|
+|-----------------------|---------------------------|
+|X 			|Soft Stop (except A joints)|
+|Y			|Deposition Open/Close|
+|Left Trigger 		|Drive Backward|
+|Right Trigger		|Drive Forward|
+|Left Stick Y-Axis	|Turn Left/Right (this seems weird, it may be X-Axis)|
+|Left D-Pad		|Pack Out|
+|Right D-Pad		|Pack In|
+|Left Bumper		|Digger Reverse|
+|Right Bumper		|Digger Forward|
+|Right Stick Y-Axis	|Digger Raise/Lower|
