@@ -1,6 +1,19 @@
 # Prerequisites
 - ROS Noetic on Ubuntu 20.04
-- RPi.GPIO (for needed robot only)
+- System packages:
+  - ros-noetic-ros-control
+  - ros-noetic-ros-controllers
+  - ros-noetic-robot-state-publisher
+  - ros-noetic-joint-state-controller
+  - ros-noetic-controller-manager
+  - ros-noetic-move-base
+  - ros-noetic-realsense2-camera
+  - ros-noetic-rtabmap-ros
+  - ros-noetic-joy
+- Python packages (for robot only):
+  - RPi.GPIO
+  - pysabertooth
+  - PyTrinamic
 - Understand how to use ROS and launch ROS nodes/launch files.
 
 # Starting Robot
