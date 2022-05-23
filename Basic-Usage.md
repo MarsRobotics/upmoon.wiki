@@ -10,6 +10,7 @@
   - ros-noetic-realsense2-camera
   - ros-noetic-rtabmap-ros
   - ros-noetic-joy
+  - ros-noetic-urdfdom-py
 - Python packages (for robot only):
   - RPi.GPIO
   - pysabertooth
