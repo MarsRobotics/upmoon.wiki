@@ -39,13 +39,15 @@
 # Joystick Controls
 |Input			|Action|
 |-----------------------|---------------------------|
-|X 			|Soft Stop (except A joints)|
-|Y			|Deposition Open/Close|
+|X 			|Soft Stop|
+|Triangle		|Deposition Open/Close|
+|Square			|Deposition Raise/Lower|
 |Left Trigger 		|Drive Backward|
 |Right Trigger		|Drive Forward|
-|Left Stick Y-Axis	|Turn Left/Right (this seems weird, it may be X-Axis)|
+|Left Stick X-Axis	|Turn Left/Right|
 |Left D-Pad		|Pack Out|
 |Right D-Pad		|Pack In|
+|Down D-Pad		|Turning State|
 |Left Bumper		|Digger Reverse|
 |Right Bumper		|Digger Forward|
 |Right Stick Y-Axis	|Digger Raise/Lower|
