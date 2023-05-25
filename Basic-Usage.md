@@ -49,5 +49,15 @@
 |Right D-Pad		|Pack In|
 |Down D-Pad		|Turning State|
 |Left Bumper		|Digger Reverse|
-|Right Bumper		|Digger Forward|
+|Right Bumper	        |Digger Forward|
 |Right Stick Y-Axis	|Digger Raise/Lower|
+|Start                  |Toggle Enter/Exit Secondary Controls|
+|Square (Start)         |Pack Dump System In/Out|
+|Left Bumper (Start)    |Select Front Left Wheel for Articulation|
+|Left Trigger (Start)   |Select Back Left Wheel for Articulation|
+|Right Bumper (Start)   |Select Front Right Wheel for Articulation|
+|Right Trigger (Start)  |Select Back Right Wheel for Articulation|
+|Right D-Pad (Start)    |Move Ankle 0.1 Radians|
+|Up D-Pad (Start)       |Move Ankle 0.5 Radians|
+|Left D-Pad (Start)     |Move Ankle -0.1 Radians|
+|Down D-Pad (Start)     |Move Ankle -0.5 Radians|
