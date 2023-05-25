@@ -48,8 +48,8 @@
 |Left D-Pad		|Pack Out|
 |Right D-Pad		|Pack In|
 |Down D-Pad		|Turning State|
-|Left Bumper		|Digger Reverse|
-|Right Bumper	        |Digger Forward|
+|Left Bumper		|Digger Stop|
+|Right Bumper	        |Digger Increment Forward 5%|
 |Right Stick Y-Axis	|Digger Raise/Lower|
 |Start                  |Toggle Enter/Exit Secondary Controls|
 |Square (Start)         |Pack Dump System In/Out|
